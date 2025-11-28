@@ -1,4 +1,4 @@
-# CarnacoSolverX
+# CarnacoSolverX (Old ver of ChatSolver)
 bruh, this name sound funny asf
 
 ## This plugin makes your chat and TabList prettier
@@ -34,3 +34,5 @@ bruh, this name sound funny asf
 
 If you have some suggestions or want support for some languages, feel free to tell about that in Discussion tab.
 Plugin made for Minecraft 1.21.4, works on Paper and Purpur
+
+This generation of plugin is currently ABADONNED, use ChatSolver instead (main branch)
