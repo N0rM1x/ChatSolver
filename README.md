@@ -1,38 +1,110 @@
-# CarnacoSolverX (Old ver of ChatSolver)
-bruh, this name sound funny asf
+# ChatSolver
 
-## This plugin makes your chat and TabList prettier
-- Adds prefixes, suffixes, automatic message coloring and HEX styling for them.
-- You can use HEX styles in actual message.
-- Also you could add some emoji placeholders or replace default minecraft`s &x colors to any HEX color you prefer.
-- Ping display in TabList is also one of the functions of this plugin.
+**Your chat, but supercharged.**
 
-## Commands
-- **/prefix <set/clear> <player> [prefix]**
-  - Sets or clears to default player`s prefix in chat and tablist. Supports HEX.
-  - **Example**: `/prefix set N0rM1x &#ffBB00Friend &e` `/prefix clear N0rM1x`
-- **/suffix <set/clear> <player> [suffix]**
-  - Sets or clears to default player`s suffix in chat and tablist. Supports HEX.
-  - **Example**: `/suffix set N0rM1x &#ffBB00 cool` `/suffix clear N0rM1x`
-- **/chatcolor <set/clear> <player> [chat color]**
-  - Sets or clears to default player`s regular chat color. Supports HEX.
-  - **Example**: `/chatcolor set N0rM1x &#ffBB00` `/chatcolor clear N0rM1x`
+ChatSolver transforms vanilla Minecraft chat with HEX colors, custom prefixes/suffixes, emoji placeholders, and advanced formatting. Say goodbye to boring default chat.
 
-## Other features
-- Emoji placeholders (`emojis.yml`)
-  - **Example**: `"heart": "❤️"`
-  - Will change `:heart:` in chat to `❤️`
-- Modifiyng default minecraft color placeholders [`&x`] (`colors_config.yml`)
-  - **Example**: `d: "<#ff0000>"`
-  - Will make everything after `&d` placeholder in chat to be painted completely **red** (`#ff00000`)
-- Language changing
-  - Used only in commands feedback, you could change it in config.yml, for **example**: `"lang: en-US"` will change command feedback language to **English**.
-  - For now plugin contains 3 languages: **English(en-US), Russian(ru-RU) and Ukrainian(ua-UA)**.
-  - Also you could add your own langauge in `message_config` directory.
+---
 
-## Info
+## ✨ Features
 
-If you have some suggestions or want support for some languages, feel free to tell about that in Discussion tab.
-Plugin made for Minecraft 1.21.4, works on Paper and Purpur
+### Chat Formatting
+- 🎨 **HEX color support** - Use `&#RRGGBB` format in chat, prefixes, and suffixes
+- 👤 **Custom prefixes & suffixes** - Per-player customization for chat and TabList
+- 🌈 **Automatic message coloring** - Set default chat colors for players
+- 🔧 **Custom color codes** - Replace default `&x` colors with your own HEX values
 
-This generation of plugin is currently ABADONNED, use ChatSolver instead (main branch)
+### Enhanced Chat
+- 😊 **Emoji placeholders** - Type `:heart:` → get ❤️
+- 📊 **Ping display** - Show player ping in TabList
+- 🌍 **Multi-language** - English, Russian, Ukrainian (add your own!)
+
+---
+
+## 📋 Commands
+
+### `/prefix <set/clear> <player> [prefix]`
+Sets or clears player's chat/TabList prefix. Supports HEX colors.
+
+**Examples:**
+```
+/prefix set N0rM1x &#ffBB00Friend &e
+/prefix clear N0rM1x
+```
+
+### `/suffix <set/clear> <player> [suffix]`
+Sets or clears player's chat/TabList suffix. Supports HEX colors.
+
+**Examples:**
+```
+/suffix set N0rM1x &#ffBB00 cool
+/suffix clear N0rM1x
+```
+
+### `/chatcolor <set/clear> <player> [chat color]`
+Sets or clears player's default chat message color. Supports HEX.
+
+**Examples:**
+```
+/chatcolor set N0rM1x &#ffBB00
+/chatcolor clear N0rM1x
+```
+
+---
+
+## ⚙️ Configuration
+
+### Emoji Placeholders (`emojis.yml`)
+Create custom emoji shortcuts:
+```yaml
+heart: "❤️"
+star: "⭐"
+fire: "🔥"
+```
+Type `:heart:` in chat → displays ❤️
+
+### Custom Color Codes (`colors_config.yml`)
+Replace default Minecraft color codes with HEX:
+```yaml
+d: "<#ff0000>"  # Makes &d show red instead of light purple
+```
+
+### Language (`config.yml`)
+Change command feedback language:
+```yaml
+lang: en-US  # Options: en-US, ru-RU, ua-UA
+```
+You can add your own language files in `message_config/` directory.
+
+---
+
+## 📦 Installation
+
+1. Download `ChatSolver.jar` from [Modrinth](https://modrinth.com/plugin/chatsolver)
+2. Place in your server's `plugins/` folder
+3. Restart server
+4. Configure in `plugins/ChatSolver/`
+
+**Requirements:**
+- Minecraft 1.21–1.21.4 *(Currently updating and optimising for newest versions.)*
+- Paper/Purpur server *(Currently working on Spigot/Folia support. Doesnt work on those now.)*
+
+---
+
+## 📝 License
+
+Licensed under GPL-3.0 - see LICENSE file for details.
+
+---
+
+## 🐛 Issues & Support
+
+Found a bug? Have a suggestion? Open an issue on [GitHub](https://github.com/N0rM1x/ChatSolver/issues).
+
+---
+
+## 💡 Why ChatSolver?
+
+Vanilla chat is functional but boring. ChatSolver gives server owners and players the tools to make chat truly theirs - with modern HEX colors, emojis, and flexible formatting that actually works.
+
+**Made by [N0rM1x](https://github.com/N0rM1x/ChatSolver)**
