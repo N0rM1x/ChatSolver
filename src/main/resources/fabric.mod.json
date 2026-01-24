@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "chatsolver",
+  "version": "${version}",
+  "name": "ChatSolver-fabric",
+  "description": "Transforms vanilla Minecraft chat with HEX colors, custom prefixes/suffixes, and emoji placeholders",
+  "authors": ["N0rM1x"],
+  "contact": {},
+  "license": "GPL-3.0",
+  "icon": "cs_icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "server": [
+      "me.N0rM1x.chatSolver.ChatSolver"
+    ]
+  },
+  "mixins": [
+    "chatsolver.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

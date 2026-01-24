@@ -1,34 +1,41 @@
+# %playerName% - Player's name
+# %chatColor% - The set chat color
+# %prefix% - The set prefix
+# %suffix% - The set suffix
 chatcolor_command:
-  # %playerName% - Player's name
-  # %chatColor% - The set chat color
-  usage: "&cUsage: /chatcolor <set/clear> <player> [chat color]"
+  only_players: "&cOnly players can use this command!"
+  no_permission: "&cYou don't have permission to use this command!"
+  usage_self: "&cUsage: /chatcolor <set/clear> [chat color]"
+  usage_others: "&cUsage: /chatcolor <set/clear> <player> [chat color]"
   no_arguments: "&cYou must specify an action (set/clear)."
   no_playername: "&cYou must specify the player's name."
-  no_content: "&cYou must specify the chat color for the player."
+  no_content: "&cYou must specify the chat color."
   set_failed: "&cFailed to set the chat color!"
   set_success: "&aSuccessfully set the chat color for player &f%playerName%&a to: &r%chatColor%⬛&a!"
   clear_failed: "&cFailed to remove the chat color!"
   clear_success: "&aSuccessfully removed the chat color for player &f%playerName%&a!"
 
 prefix_command:
-  # %playerName% - Player's name
-  # %prefix% - The set prefix
-  usage: "&cUsage: /prefix <set/clear> <player> [prefix]"
+  only_players: "&cOnly players can use this command!"
+  no_permission: "&cYou don't have permission to use this command!"
+  usage_self: "&cUsage: /prefix <set/clear> [prefix]"
+  usage_others: "&cUsage: /prefix <set/clear> <player> [prefix]"
   no_arguments: "&cYou must specify an action (set/clear)."
   no_playername: "&cYou must specify the player's name."
-  no_content: "&cYou must specify a prefix for the player."
+  no_content: "&cYou must specify a prefix."
   set_failed: "&cFailed to set the prefix!"
   set_success: "&aSuccessfully set the prefix for player &f%playerName%&a to: &r%prefix%%playerName%&a!"
   clear_failed: "&cFailed to remove the prefix!"
   clear_success: "&aSuccessfully removed the prefix for player &f%playerName%&a!"
 
 suffix_command:
-  # %playerName% - Player's name
-  # %suffix% - The set suffix
-  usage: "&cUsage: /suffix <set/clear> <player> [suffix]"
+  only_players: "&cOnly players can use this command!"
+  no_permission: "&cYou don't have permission to use this command!"
+  usage_self: "&cUsage: /suffix <set/clear> [suffix]"
+  usage_others: "&cUsage: /suffix <set/clear> <player> [suffix]"
   no_arguments: "&cYou must specify an action (set/clear)."
   no_playername: "&cYou must specify the player's name."
-  no_content: "&cYou must specify a suffix for the player."
+  no_content: "&cYou must specify a suffix."
   set_failed: "&cFailed to set the suffix!"
   set_success: "&aSuccessfully set the suffix for player &f%playerName%&a to: &r%playerName%%suffix%&a!"
   clear_failed: "&cFailed to remove the suffix!"

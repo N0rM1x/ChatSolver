@@ -5,7 +5,7 @@
 # %message% - message content, sent my player
 # %chatcolor% - color of player's chat
 # =========================
-# Languages supported by plugin:
+# Languages supported by mod:
 # ru-RU - Russian
 # ua-UA - Ukrainian
 # en-US - English
@@ -25,7 +25,7 @@ tablist:
 
 prefixes:
   default:
-    prefix: "&Player &f"
+    prefix: "&7Player &f"
 
 suffixes:
   default:

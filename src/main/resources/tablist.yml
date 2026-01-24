@@ -1,0 +1,37 @@
+# =========================
+# %player% - player's prefix
+# %ping% - player's ping
+# %tps% - server's tick per second
+# %mspt% - server's ms per tick
+# %online% - server's current online
+# %max% - server's max player slots
+# %worldtime% - current time in game world
+# %servertime% - current time on a server's host
+# =========================
+# Here you can enable or disable each feature of tablist or formatted name display on top of a player.
+# You can disable formatted look in tablist if you need so (scoreboard option)
+# Formatted look of players in tab and world will be taken from mod's main config and player-styles.yml
+# =========================
+
+tablist:
+  enabled: true
+
+  header:
+    enabled: true
+    text:
+      - ""
+      - "&eWelcome, %player%"
+      - "&7Your ping: &f%ping% &7TPS: &f%tps%"
+      - ""
+
+  footer:
+    enabled: true
+    text:
+      - ""
+      - "&7Online: &f%online%&7/&f%max%"
+      - "&7Game time: &f%worldtime%"
+      - "&7World time: &f%servertime%"
+      - ""
+
+  scoreboard:
+    enabled: true
