@@ -1,4 +1,4 @@
-# ChatSolver
+# ChatSolver / Fabric [1.21.X]
 
 **Your chat, but supercharged.**
 
@@ -13,10 +13,9 @@ ChatSolver transforms vanilla Minecraft chat with HEX colors, custom prefixes/su
 - 👤 **Custom prefixes & suffixes** - Per-player customization for chat and TabList
 - 🌈 **Automatic message coloring** - Set default chat colors for players
 - 🔧 **Custom color codes** - Replace default `&x` colors with your own HEX values
-- ⭐ **Pretty Tablist** _(Currently Fabric's special)_ - Adds Header and Footer to Tablist 
+- ⭐ **Pretty Tablist** - Adds Header and Footer to Tablist 
 
 ### Enhanced Chat
-- 😊 **Emoji placeholders** - Type `:heart:` → get ❤️ _(currently works only on Paper\Purpur verison)_
 - 📊 **Ping display** - Show player ping in TabList
 - 🌍 **Multi-language** - English, Russian, Ukrainian (add your own!)
 
@@ -54,16 +53,6 @@ Sets or clears player's default chat message color. Supports HEX.
 
 ## ⚙️ Configuration
 
-### Emoji Placeholders (`emojis.yml`)
-Create custom emoji shortcuts:
-```yaml
-heart: "❤️"
-star: "⭐"
-fire: "🔥"
-```
-Type `:heart:` in chat → displays ❤️
-_(currently works only on Paper\Purpur verison)_
-
 ### Custom Color Codes (`colors_config.yml`)
 Replace default Minecraft color codes with HEX:
 ```yaml
@@ -77,7 +66,7 @@ lang: en-US  # Options: en-US, ru-RU, ua-UA
 ```
 You can add your own language files in `ChatSolver/message_lang/` directory.
 
-### Tablist _(Currently Fabric's special)_ (`tablist.yml`)
+### Tablist (`tablist.yml`)
 Enchance your tablist with cool footer and header features:
 ```yaml
 header:
@@ -93,13 +82,12 @@ Supports multiple placeholders for most of needed information.
 
 ## 📦 Installation
 
-1. Download `ChatSolver.jar` from [Modrinth](https://modrinth.com/plugin/chatsolver)
-2. Place in your server's `plugins/` or `mods` folder
+1. Download `chatsolver-fabric.jar` from [Modrinth](https://modrinth.com/plugin/chatsolver)
+2. Place in your server's `mods` folder
 3. Restart server
-4. Configure in `plugins/ChatSolver/` or `config/ChatSolver/`
+4. Configure in `config/ChatSolver/`
 
 **Requirements:**
-- Paper/Purpur 1.21–1.21.4 server *(Currently working on Spigot/Folia support. Doesnt work on those now. Currently updating and optimising for newest versions.)*
 - Fabric 1.21–1.21.11 server *(Not sure about every exact version support. Currently works perfect on 1.21.4 and 1.21.11.)*
 
 ---
